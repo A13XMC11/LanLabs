@@ -3,6 +3,7 @@ import { Routes, Route, useLocation } from 'react-router-dom';
 import Header from './components/Header.jsx';
 import Footer from './components/Footer.jsx';
 import Loader from './components/Loader.jsx';
+import MetaPixelTracker from './components/MetaPixelTracker.jsx';
 import { TransitionProvider } from './components/Transition.jsx';
 import { ScrollTrigger } from './lib/gsap.js';
 import { startSmoothScroll } from './lib/smooth.js';
@@ -59,6 +60,7 @@ export default function App() {
     <TransitionProvider>
       <Loader />
       <RouteEffects />
+      <MetaPixelTracker />
       <Header />
       <Suspense fallback={null}>
         <Routes>
