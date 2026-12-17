@@ -3,6 +3,7 @@ import imgAquaGroup from '../../img/portafolio/aquagroup.png';
 import imgRecetarioDigital from '../../img/portafolio/recetario-digital.png';
 import imgControlVehicular from '../../img/portafolio/control-vehicular.png';
 import imgBodyHealthGym from '../../img/portafolio/bodyhealthgym.png';
+import imgIngelpower from '../../img/portafolio/ingelpower.png';
 
 export const projects = [
   {
@@ -54,5 +55,15 @@ export const projects = [
     url: 'https://bodyhealthgym.vercel.app/',
     impact: 'Control centralizado de socios, pagos e información operativa del gimnasio.',
     img: imgBodyHealthGym,
+  },
+  {
+    id: 6,
+    title: 'INGELPOWER',
+    category: 'Web',
+    description: 'Sitio corporativo para empresa de ingeniería eléctrica, media tensión y cables especiales en Ecuador.',
+    stack: ['Diseño Web', 'SEO', 'Contenido'],
+    url: 'https://www.ingelpower.com/',
+    impact: 'Servicios, productos y experiencia (como el Metro de Quito) presentados para captar cotizaciones industriales.',
+    img: imgIngelpower,
   },
 ];
