@@ -4,6 +4,7 @@ import imgRecetarioDigital from '../../img/portafolio/recetario-digital.png';
 import imgControlVehicular from '../../img/portafolio/control-vehicular.png';
 import imgBodyHealthGym from '../../img/portafolio/bodyhealthgym.png';
 import imgIngelpower from '../../img/portafolio/ingelpower.png';
+import imgMobella from '../../img/portafolio/mobella.png';
 
 export const projects = [
   {
@@ -65,5 +66,15 @@ export const projects = [
     url: 'https://www.ingelpower.com/',
     impact: 'Servicios, productos y experiencia (como el Metro de Quito) presentados para captar cotizaciones industriales.',
     img: imgIngelpower,
+  },
+  {
+    id: 7,
+    title: 'Mobella',
+    category: 'E-commerce',
+    description: 'Tienda en línea de joyería con catálogo de collares, pulseras, aretes y anillos, carrito de compras y puntos de venta.',
+    stack: ['Odoo', 'eCommerce', 'Diseño Web'],
+    url: 'https://mobella.odoo.com/',
+    impact: 'Venta online con envíos a todo Ecuador y opción de retiro en tienda física.',
+    img: imgMobella,
   },
 ];
