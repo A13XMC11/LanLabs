@@ -3,7 +3,33 @@ import PageHero from '../components/PageHero.jsx';
 import Button from '../components/Button.jsx';
 import FinalCTA from '../sections/FinalCTA.jsx';
 import { getWhatsAppLink } from '../lib/contact.js';
+import { usePageMeta, SITE_URL } from '../lib/usePageMeta.js';
 import { CAP_WHATSAPP_INTRO, CAP_QUOTE_LABEL, programs, modules, steps, modalities, faqs } from '../data/capacitaciones.js';
+
+const META_TITLE = 'Capacitaciones con Claude | LanLabs';
+const META_DESCRIPTION = 'Capacitamos a tu equipo en Claude y lo integramos con las herramientas de tu negocio. Talleres, programas aplicados e integración a medida. Agenda un diagnóstico.';
+const META_PATH = '/capacitaciones';
+
+const META_JSON_LD = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: META_TITLE,
+    description: META_DESCRIPTION,
+    serviceType: 'Capacitación empresarial en inteligencia artificial',
+    url: `${SITE_URL}${META_PATH}`,
+    provider: { '@type': 'Organization', name: 'LanLabs', url: SITE_URL },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(([question, answer]) => ({
+      '@type': 'Question',
+      name: question,
+      acceptedAnswer: { '@type': 'Answer', text: answer },
+    })),
+  },
+];
 
 const FINAL_MESSAGE = 'Hola LanLabs, quiero agendar un diagnóstico para capacitar a mi equipo en Claude.';
 
@@ -32,6 +58,7 @@ function ProgramCard({ program, index, total }) {
 }
 
 export default function Capacitaciones() {
+  usePageMeta({ title: META_TITLE, description: META_DESCRIPTION, path: META_PATH, jsonLd: META_JSON_LD });
   return (
     <Page>
       <PageHero number="05 / 06" eyebrow="Capacitaciones" video="chat" title={<>Tu equipo trabajando con <em>Claude</em>, no probando al azar</>} lead="Capacitamos a tu equipo y conectamos Claude a las herramientas de tu negocio para que la IA ahorre tiempo real desde la primera semana.">
