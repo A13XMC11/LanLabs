@@ -65,7 +65,7 @@ export default function Capacitaciones() {
         <Button href={getWhatsAppLink(CAP_WHATSAPP_INTRO)} variant="light">Agendar diagnóstico</Button>
       </PageHero>
 
-      <section className="band band--paper plans" id="programas">
+      <section className="band band--paper plans cap-programs" id="programas">
         <div className="wrap">
           <div className="sect-head">
             <div><p className="eyebrow eyebrow--ink"><i /> Qué ofrecemos</p><h2 data-words>Tres formas de <em>empezar con Claude.</em></h2></div>
@@ -117,6 +117,8 @@ export default function Capacitaciones() {
           </div>
         </div>
       </section>
+
+      <p className="cap-disclaimer wrap">Claude es una marca de Anthropic. LanLabs es un proveedor independiente de capacitación y no está afiliada a Anthropic.</p>
 
       <FinalCTA title={<>Empecemos por <em>un diagnóstico.</em></>} body="Conversamos 30 minutos, sin costo, sobre tu equipo y tus procesos, y te proponemos un primer paso concreto." message={FINAL_MESSAGE} secondary={{ to: '/servicios', label: 'Ver servicios' }} />
     </Page>

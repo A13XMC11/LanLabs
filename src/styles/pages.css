@@ -74,7 +74,7 @@
 .howto__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; }
 .howto__steps { display: grid; gap: 1rem; }
 .howto__steps li { display: grid; grid-template-columns: auto 1fr; gap: 1.4rem; padding: 1.6rem; border: 1px solid var(--line); border-radius: 28px; background: rgba(255, 255, 255, 0.04); }
-.howto__steps span { font-size: 2.6rem; font-weight: 700; letter-spacing: -0.05em; color: transparent; -webkit-text-stroke: 1.5px var(--sky); line-height: 1; }
+.howto__steps span { font-size: 2.6rem; font-weight: 700; letter-spacing: -0.05em; color: transparent; -webkit-text-stroke: 1.5px var(--claude); line-height: 1; }
 .howto__steps p { color: var(--muted); }
 .faq__grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(2rem, 6vw, 6rem); }
 .faq h2 { color: var(--navy); }
@@ -177,17 +177,24 @@ a.prow:hover .prow__go { transform: rotate(45deg); background: var(--ice); color
 }
 
 /* Capacitaciones */
+.cap-programs, .cap-syllabus, .cap-process, .cap-modal { --claude: #D97757; --claude-soft: rgba(217, 119, 87, 0.14); }
+.cap-programs .plan__badge { background: var(--claude); color: var(--night); }
+.cap-programs .plan li::before, .cap-programs .plan--featured li::before { background: var(--claude); box-shadow: 0 0 0 4px var(--claude-soft); }
+.cap-programs .eyebrow i, .cap-syllabus .eyebrow i, .cap-process .eyebrow i, .cap-modal .eyebrow i { background: var(--claude); box-shadow: 0 0 0 4px var(--claude-soft); animation: none; }
+.cap-modules li:hover, .cap-modal__grid article:hover { border-color: var(--claude); background: var(--claude-soft); }
+.cap-modules li, .cap-modal__grid article { transition: border-color 0.3s, background 0.3s; }
+.cap-disclaimer { padding-block: 1.2rem; text-align: center; font-size: 0.8rem; color: var(--muted-ink); background: var(--paper); max-width: none; width: 100%; }
 .cap-grid { grid-template-columns: repeat(3, 1fr); }
 .cap-for { margin-top: 1rem; font-size: 0.92rem; opacity: 0.85; }
 .cap-quote { margin: 1.2rem 0 1.4rem; padding: 0.8rem 1rem; border-radius: 16px; border: 1px dashed currentColor; font-size: 0.9rem; font-weight: 600; opacity: 0.85; }
 .cap-modules { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
 .cap-modules li { display: grid; grid-template-columns: auto 1fr; gap: 1.4rem; padding: 1.6rem; border: 1px solid var(--line); border-radius: 28px; background: rgba(255, 255, 255, 0.04); }
-.cap-modules span { font-size: 2.2rem; font-weight: 700; letter-spacing: -0.05em; color: transparent; -webkit-text-stroke: 1.5px var(--sky); line-height: 1; }
+.cap-modules span { font-size: 2.2rem; font-weight: 700; letter-spacing: -0.05em; color: transparent; -webkit-text-stroke: 1.5px var(--claude); line-height: 1; }
 .cap-modules h3 { font-size: 1.2rem; margin-bottom: 0.3rem; }
 .cap-modules p { color: var(--muted); }
 .cap-steps li { background: #fff; border-color: var(--line-ink); color: var(--ink); }
 .cap-steps p { color: inherit; opacity: 0.7; }
-.cap-steps span { -webkit-text-stroke-color: var(--royal); }
+.cap-steps span { -webkit-text-stroke-color: #C4552F; }
 .band--night .sect-head h2 { color: #fff; }
 .band--night .sect-head > p { color: var(--muted); }
 .cap-modal__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
