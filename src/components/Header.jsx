@@ -10,6 +10,7 @@ const items = [
   ['Proyectos', '/portafolio'],
   ['Estudio', '/sobre'],
   ['Planes', '/planes'],
+  ['Capacitaciones', '/capacitaciones'],
   ['Contacto', '/contacto'],
 ];
 

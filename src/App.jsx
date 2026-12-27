@@ -14,6 +14,7 @@ const Services = lazy(() => import('./pages/Services.jsx'));
 const Portfolio = lazy(() => import('./pages/Portfolio.jsx'));
 const Contact = lazy(() => import('./pages/Contact.jsx'));
 const Planes = lazy(() => import('./pages/Planes.jsx'));
+const Capacitaciones = lazy(() => import('./pages/Capacitaciones.jsx'));
 const NotFound = lazy(() => import('./pages/NotFound.jsx'));
 
 const pageTitles = {
@@ -22,6 +23,7 @@ const pageTitles = {
   '/portafolio': 'Proyectos | LanLabs',
   '/sobre': 'El estudio | LanLabs',
   '/planes': 'Planes web | LanLabs',
+  '/capacitaciones': 'Capacitaciones con Claude | LanLabs',
   '/contacto': 'Contacto | LanLabs',
 };
 
@@ -70,6 +72,7 @@ export default function App() {
           <Route path="/portafolio" element={<Portfolio key={pathname} />} />
           <Route path="/contacto" element={<Contact key={pathname} />} />
           <Route path="/planes" element={<Planes key={pathname} />} />
+          <Route path="/capacitaciones" element={<Capacitaciones key={pathname} />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>

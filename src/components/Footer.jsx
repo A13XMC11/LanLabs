@@ -2,7 +2,7 @@ import { getWhatsAppLink } from '../lib/contact.js';
 import TLink from './TLink.jsx';
 import symbol from '../../img/brand/symbol.png';
 
-const links = [['Servicios', '/servicios'], ['Proyectos', '/portafolio'], ['Estudio', '/sobre'], ['Planes', '/planes'], ['Contacto', '/contacto']];
+const links = [['Servicios', '/servicios'], ['Proyectos', '/portafolio'], ['Estudio', '/sobre'], ['Planes', '/planes'], ['Capacitaciones', '/capacitaciones'], ['Contacto', '/contacto']];
 
 export default function Footer() {
   return (

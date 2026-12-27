@@ -22,7 +22,7 @@ const principles = [
 export default function About() {
   return (
     <Page>
-      <PageHero number="02 / 05" eyebrow="El estudio" video="globe" title={<>Curiosidad para explorar. <em>Criterio para construir.</em></>} lead="LanLabs es un estudio digital en Ecuador. Diseñamos experiencias web, asistentes y automatizaciones para que la tecnología haga más fácil el trabajo de las personas." />
+      <PageHero number="02 / 06" eyebrow="El estudio" video="globe" title={<>Curiosidad para explorar. <em>Criterio para construir.</em></>} lead="LanLabs es un estudio digital en Ecuador. Diseñamos experiencias web, asistentes y automatizaciones para que la tecnología haga más fácil el trabajo de las personas." />
       <StoryScene dir="globe" chapters={chapters} giant="EXPLORA" label="Quiénes somos" />
       <section className="band band--paper manifesto">
         <div className="wrap manifesto__grid">

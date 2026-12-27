@@ -23,7 +23,7 @@ export default function Portfolio() {
 
   return (
     <Page>
-      <PageHero number="03 / 05" eyebrow="Proyectos" video="chat" title={<>Ideas que salieron <em>del laboratorio.</em></>} lead="Cada proyecto responde a un contexto distinto. Aquí puedes ver qué construimos, para quién y con qué herramientas." />
+      <PageHero number="03 / 06" eyebrow="Proyectos" video="chat" title={<>Ideas que salieron <em>del laboratorio.</em></>} lead="Cada proyecto responde a un contexto distinto. Aquí puedes ver qué construimos, para quién y con qué herramientas." />
       <section className="band band--paper works" aria-label="Proyectos de LanLabs">
         <div className="wrap">
           <div className="works__filters" role="group" aria-label="Filtrar proyectos">

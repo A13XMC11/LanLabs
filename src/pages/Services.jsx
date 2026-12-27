@@ -53,7 +53,7 @@ export default function Services() {
 
   return (
     <Page>
-      <PageHero number="01 / 05" eyebrow="Servicios" video="chat" title={<>Tecnología hecha para <em>trabajar contigo.</em></>} lead="Cada solución comienza con una pregunta concreta: ¿qué puede funcionar mejor en tu negocio?" />
+      <PageHero number="01 / 06" eyebrow="Servicios" video="chat" title={<>Tecnología hecha para <em>trabajar contigo.</em></>} lead="Cada solución comienza con una pregunta concreta: ¿qué puede funcionar mejor en tu negocio?" />
       <section className="band band--night svc" ref={rootRef}>
         <div className="wrap svc__grid">
           <div className="svc__visual" aria-hidden="true">

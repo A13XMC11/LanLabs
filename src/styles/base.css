@@ -107,7 +107,7 @@ em .w > span { background: linear-gradient(100deg, var(--sky), #ffffff 90%); -we
 .brand-logo__symbol { height: 2rem; width: auto; }
 .brand-logo__wordmark { height: 1.55rem; width: auto; }
 .header__nav { display: flex; gap: 0.2rem; }
-.header__nav a { position: relative; padding: 0.55rem 1rem; border-radius: 999px; font-size: 0.92rem; font-weight: 500; color: rgba(220, 239, 255, 0.82); transition: color 0.3s, background 0.3s; }
+.header__nav a { position: relative; padding: 0.55rem 0.8rem; border-radius: 999px; font-size: 0.92rem; font-weight: 500; color: rgba(220, 239, 255, 0.82); transition: color 0.3s, background 0.3s; }
 .header__nav a:hover, .header__nav a.is-current { color: #fff; background: rgba(255, 255, 255, 0.1); }
 .header__cta { padding: 0.8rem 1.4rem; border-radius: 999px; background: var(--ice); color: var(--night); font-weight: 600; font-size: 0.92rem; transition: background 0.3s, transform 0.3s var(--ease); }
 .header__cta:hover { background: #fff; transform: translateY(-2px); }

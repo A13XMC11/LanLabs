@@ -175,3 +175,24 @@ a.prow:hover .prow__go { transform: rotate(45deg); background: var(--ice); color
   .peek { display: none; }
   .stories__offset { margin-top: 0; }
 }
+
+/* Capacitaciones */
+.cap-grid { grid-template-columns: repeat(3, 1fr); }
+.cap-for { margin-top: 1rem; font-size: 0.92rem; opacity: 0.85; }
+.cap-quote { margin: 1.2rem 0 1.4rem; padding: 0.8rem 1rem; border-radius: 16px; border: 1px dashed currentColor; font-size: 0.9rem; font-weight: 600; opacity: 0.85; }
+.cap-modules { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.cap-modules li { display: grid; grid-template-columns: auto 1fr; gap: 1.4rem; padding: 1.6rem; border: 1px solid var(--line); border-radius: 28px; background: rgba(255, 255, 255, 0.04); }
+.cap-modules span { font-size: 2.2rem; font-weight: 700; letter-spacing: -0.05em; color: transparent; -webkit-text-stroke: 1.5px var(--sky); line-height: 1; }
+.cap-modules h3 { font-size: 1.2rem; margin-bottom: 0.3rem; }
+.cap-modules p { color: var(--muted); }
+.cap-steps li { background: #fff; border-color: var(--line-ink); color: var(--ink); }
+.cap-steps p { color: inherit; opacity: 0.7; }
+.cap-steps span { -webkit-text-stroke-color: var(--royal); }
+.band--night .sect-head h2 { color: #fff; }
+.band--night .sect-head > p { color: var(--muted); }
+.cap-modal__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.cap-modal__grid article { padding: 2rem; border: 1px solid var(--line); border-radius: 28px; background: rgba(255, 255, 255, 0.04); }
+.cap-modal__grid h3 { font-size: 1.4rem; margin-bottom: 0.5rem; }
+.cap-modal__grid p { color: var(--muted); }
+@media (max-width: 1100px) { .cap-grid { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .cap-modules, .cap-modal__grid { grid-template-columns: 1fr; } }

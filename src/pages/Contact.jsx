@@ -25,7 +25,7 @@ export default function Contact() {
 
   return (
     <Page>
-      <PageHero number="05 / 05" eyebrow="Contacto" video="chat" title={<>Toda buena idea empieza <em>con una conversación.</em></>} lead="No necesitas llegar con una solución definida. Cuéntanos qué te gustaría mejorar y encontraremos juntos un punto de partida." />
+      <PageHero number="06 / 06" eyebrow="Contacto" video="chat" title={<>Toda buena idea empieza <em>con una conversación.</em></>} lead="No necesitas llegar con una solución definida. Cuéntanos qué te gustaría mejorar y encontraremos juntos un punto de partida." />
       <section className="band band--paper contact">
         <div className="wrap contact__grid">
           <form className="composer" onSubmit={submit} data-reveal>

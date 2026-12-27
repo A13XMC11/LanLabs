@@ -32,7 +32,7 @@ function spotlight(event) {
 export default function Planes() {
   return (
     <Page>
-      <PageHero number="04 / 05" eyebrow="Planes web" video="globe" title={<>Una web a la medida <em>de tu siguiente paso.</em></>} lead="Estas opciones orientan el alcance y la inversión. Antes de comenzar, definimos juntos una propuesta concreta para tu proyecto.">
+      <PageHero number="04 / 06" eyebrow="Planes web" video="globe" title={<>Una web a la medida <em>de tu siguiente paso.</em></>} lead="Estas opciones orientan el alcance y la inversión. Antes de comenzar, definimos juntos una propuesta concreta para tu proyecto.">
         <Button href={getWhatsAppLink('Hola LanLabs. Quiero conversar sobre un plan web para mi negocio.')} variant="light">Encontrar mi plan</Button>
       </PageHero>
       <section className="band band--paper plans" id="planes">
