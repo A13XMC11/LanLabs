@@ -5,10 +5,10 @@ import FinalCTA from '../sections/FinalCTA.jsx';
 import { getWhatsAppLink } from '../lib/contact.js';
 
 const plans = [
-  { name: 'Esencial', price: '$350 – $500', for: 'Una presencia clara para comenzar.', features: ['3 a 5 páginas personalizadas', 'SEO básico', 'Formulario de contacto', 'Diseño adaptable', 'Orientación para dominio y hosting'] },
-  { name: 'Profesional', price: '$800 – $1,200', for: 'Más contenido y autonomía para crecer.', featured: true, features: ['Hasta 15 páginas y blog', 'SEO avanzado', 'Formularios dinámicos', 'Integración con redes sociales'] },
-  { name: 'Avanzado', price: '$1,800 – $3,000', for: 'Una experiencia conectada al negocio.', features: ['Tienda en línea', 'Integración de pagos', 'Panel de pedidos y clientes', 'SEO técnico', 'Soporte durante 30 días'] },
-  { name: 'Experiencia 3D', price: '$3,500 – $6,000+', for: 'Interacción visual hecha a medida.', video: true, features: ['Escenas WebGL y Three.js', 'Animación avanzada', 'Funciones del plan Avanzado', 'Documentación y capacitación', 'Optimización de rendimiento'] },
+  { name: 'Esencial', price: '$200', for: 'Una presencia clara para comenzar.', features: ['3 a 5 páginas personalizadas', 'SEO básico', 'Formulario de contacto', 'Diseño adaptable', 'Orientación para dominio y hosting'] },
+  { name: 'Profesional', price: '$400', for: 'Más contenido y autonomía para crecer.', featured: true, features: ['Hasta 15 páginas y blog', 'SEO avanzado', 'Formularios dinámicos', 'Integración con redes sociales'] },
+  { name: 'Avanzado', price: '$900', for: 'Una experiencia conectada al negocio.', features: ['Tienda en línea con Odoo', 'Integración de pagos', 'Panel de pedidos y clientes', 'SEO técnico', 'Soporte durante 30 días', 'Mensualidad de $75: alojamiento, copias y mantenimiento', 'Licencia de Odoo aparte'] },
+  { name: 'Experiencia 3D', price: '$800', for: 'Interacción visual hecha a medida.', video: true, features: ['Escenas WebGL y Three.js', 'Animación avanzada', 'Funciones del plan Profesional', 'Documentación y capacitación', 'Optimización de rendimiento'] },
 ];
 
 const steps = [
@@ -18,7 +18,7 @@ const steps = [
 ];
 
 const faqs = [
-  ['¿Los precios son fijos?', 'Son rangos orientativos. El alcance final y la inversión quedan definidos en una propuesta escrita para tu proyecto.'],
+  ['¿Los precios son fijos?', 'Son precios orientativos. El alcance final y la inversión quedan definidos en una propuesta escrita para tu proyecto.'],
   ['¿Puedo empezar con un plan y crecer después?', 'Sí. Te ayudamos a definir qué necesita tu web ahora y qué puede esperar para una siguiente etapa.'],
   ['¿Cómo empiezo?', 'Escríbenos por WhatsApp con tu idea. Conversamos y te proponemos un primer paso concreto.'],
 ];
@@ -39,7 +39,7 @@ export default function Planes() {
         <div className="wrap">
           <div className="sect-head">
             <div><p className="eyebrow eyebrow--ink"><i /> Opciones</p><h2 data-words>El alcance correcto <em>para cada etapa.</em></h2></div>
-            <p data-reveal>Los precios son rangos orientativos. El alcance final queda definido en la propuesta.</p>
+            <p data-reveal>Los precios son orientativos. El alcance final queda definido en la propuesta.</p>
           </div>
           <div className="plans__grid" data-stagger>
             {plans.map((plan, i) => (
